@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KOFЕ &amp; ТОЧКА — кофейня в Минске</title>
+  <meta name="description" content="Уютная кофейня в центре Минска. Своё зерно, свежая выпечка, латте-арт. Бронирование столиков, доставка и самовывоз. Цены в BYN." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+<!-- ================= ШАПКА ================= -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="На главную">
+      <span class="logo__mark">☕</span>
+      <span class="logo__text">KOFЕ&nbsp;&amp;&nbsp;ТОЧКА</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <ul class="nav__list">
+        <li><a href="#menu" class="nav__link">Меню</a></li>
+        <li><a href="#about" class="nav__link">О нас</a></li>
+        <li><a href="#gallery" class="nav__link">Галерея</a></li>
+        <li><a href="#contacts" class="nav__link">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a href="tel:+375290000000" class="header__phone">+375 29 000-00-00</a>
+      <a href="#booking" class="btn btn--primary btn--sm">
+        Забронировать
+      </a>
+    </div>
+
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Мобильное меню -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu__overlay" data-menu-close></div>
+  <aside class="mobile-menu__panel">
+    <button class="mobile-menu__close" aria-label="Закрыть меню" data-menu-close>×</button>
+    <ul class="mobile-menu__list">
+      <li><a href="#menu">Меню</a></li>
+      <li><a href="#about">О нас</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#booking">Бронирование</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+    <a href="tel:+375290000000" class="mobile-menu__phone">+375 29 000-00-00</a>
+    <a href="#booking" class="btn btn--primary" data-menu-close>Забронировать столик</a>
+  </aside>
+</div>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero__media">
+      <img
+        src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=80"
+        alt="Интерьер кофейни"
+        loading="eager"
+        width="1600"
+        height="900"
+      />
+    </div>
+    <div class="hero__overlay"></div>
+
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="hero__eyebrow">Кофейня · Минск · с 2018 года</p>
+        <h1 class="hero__title">
+          <span class="hero__line">Кофе, к которому</span>
+          <span class="hero__line">хочется <em class="accent-word">возвращаться
+            <svg class="underline" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M2,8 Q60,2 120,6 T238,5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </em></span>
+        </h1>
+        <p class="hero__lead">
+          Своя обжарка, свежая выпечка каждое утро и место, где можно остаться
+          на пару часов с ноутбуком или книгой.
+        </p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn--primary btn--pulse">
+            Забронировать столик
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#menu" class="btn btn--ghost btn--on-dark">
+            Смотреть меню
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">листайте ↓</div>
+  </section>
+
+  <!-- ================= ХИТЫ ================= -->
+  <section class="section hits">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">Хиты продаж</p>
+        <h2 class="section__title">То, за чем возвращаются</h2>
+        <p class="section__lead">Четыре позиции, которые заказывают чаще всего. Все цены — в BYN.</p>
+      </header>
+
+      <div class="hits__grid">
+        <article class="hit-card" data-reveal>
+          <div class="hit-card__media">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&q=80" alt="Капучино" loading="lazy" width="400" height="500" />
+          </div>
+          <div class="hit-card__body">
+            <h3 class="hit-card__title">Капучино</h3>
+            <p class="hit-card__desc">Плотное молоко, тёмная пенка, своё зерно.</p>
+            <p class="hit-card__price">5,50 <span>BYN</span></p>
+          </div>
+        </article>
+
+        <article class="hit-card" data-reveal>
+          <div class="hit-card__media">
+            <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=600&q=80" alt="Раф" loading="lazy" width="400" height="500" />
+          </div>
+          <div class="hit-card__body">
+            <h3 class="hit-card__title">Раф ванильный</h3>
+            <p class="hit-card__desc">Сливки, ваниль, мягкая текстура.</p>
+            <p class="hit-card__price">6,50 <span>BYN</span></p>
+          </div>
+        </article>
+
+        <article class="hit-card" data-reveal>
+          <div class="hit-card__media">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80" alt="Круассан" loading="lazy" width="400" height="500" />
+          </div>
+          <div class="hit-card__body">
+            <h3 class="hit-card__title">Круассан с миндалём</h3>
+            <p class="hit-card__desc">Печём каждое утро. Слоистый, хрустящий.</p>
+            <p class="hit-card__price">5,50 <span>BYN</span></p>
+          </div>
+        </article>
+
+        <article class="hit-card" data-reveal>
+          <div class="hit-card__media">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80" alt="Чизкейк" loading="lazy" width="400" height="500" />
+          </div>
+          <div class="hit-card__body">
+            <h3 class="hit-card__title">Чизкейк классический</h3>
+            <p class="hit-card__desc">Нежный, без лишней сладости.</p>
+            <p class="hit-card__price">8,50 <span>BYN</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ПРЕИМУЩЕСТВА ================= -->
+  <section class="benefits">
+    <div class="container benefits__grid">
+      <div class="benefit" data-reveal>
+        <div class="benefit__icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <ellipse cx="12" cy="12" rx="6" ry="9" transform="rotate(35 12 12)"/>
+            <path d="M6 18C9 15 15 9 18 6"/>
+          </svg>
+        </div>
+        <h3 class="benefit__title">Своя обжарка</h3>
+        <p class="benefit__text">Обжариваем зерно небольшими партиями — свежесть не больше 14 дней.</p>
+      </div>
+
+      <div class="benefit" data-reveal>
+        <div class="benefit__icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 15c2-2 4-2 6 0s4 2 6 0 2-2 4 0"/>
+            <path d="M4 19c2-2 4-2 6 0s4 2 6 0 2-2 4 0"/>
+            <path d="M8 12V6a2 2 0 0 1 4 0v6"/>
+            <path d="M12 12V6a2 2 0 0 1 4 0v6"/>
+          </svg>
+        </div>
+        <h3 class="benefit__title">Свежая выпечка</h3>
+        <p class="benefit__text">Круассаны и десерты выходят из печи к открытию и к полудню.</p>
+      </div>
+
+      <div class="benefit" data-reveal>
+        <div class="benefit__icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M3 12a9 9 0 0 1 18 0"/>
+            <path d="M6 12a6 6 0 0 1 12 0"/>
+            <path d="M9 12a3 3 0 0 1 6 0"/>
+            <circle cx="12" cy="15" r="1" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3 class="benefit__title">Wi-Fi и розетки</h3>
+        <p class="benefit__text">Работайте спокойно: розетки у каждого стола, тихий интернет.</p>
+      </div>
+
+      <div class="benefit" data-reveal>
+        <div class="benefit__icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M3 12h18M5 12a7 7 0 0 1 14 0v5a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3v-5z"/>
+            <path d="M9 8c1-1 2-1 3 0s2 1 3 0"/>
+          </svg>
+        </div>
+        <h3 class="benefit__title">Самовывоз и доставка</h3>
+        <p class="benefit__text">Соберём заказ за 10 минут — заберёте по пути или привезём.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= МЕНЮ ================= -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">Меню</p>
+        <h2 class="section__title">Что у нас есть</h2>
+        <p class="section__lead">Все цены в BYN. Полное меню можно скачать в PDF.</p>
+      </header>
+
+      <div class="menu__tabs" role="tablist" aria-label="Категории меню" data-reveal>
+        <button class="chip is-active" data-menu-tab="coffee">Кофе</button>
+        <button class="chip" data-menu-tab="alt">Альтернатива</button>
+        <button class="chip" data-menu-tab="desserts">Десерты</button>
+        <button class="chip" data-menu-tab="breakfast">Завтраки</button>
+      </div>
+
+      <div class="menu__panels">
+        <!-- Кофе -->
+        <div class="menu__panel is-active" data-menu-panel="coffee">
+          <ul class="menu__list">
+            <li><span class="menu__name">Эспрессо</span><span class="menu__dots"></span><span class="menu__price">3,50 BYN</span></li>
+            <li><span class="menu__name">Американо</span><span class="menu__dots"></span><span class="menu__price">4,00 BYN</span></li>
+            <li><span class="menu__name">Капучино</span><span class="menu__dots"></span><span class="menu__price">5,50 BYN</span></li>
+            <li><span class="menu__name">Латте</span><span class="menu__dots"></span><span class="menu__price">6,00 BYN</span></li>
+            <li><span class="menu__name">Флэт уайт</span><span class="menu__dots"></span><span class="menu__price">6,50 BYN</span></li>
+            <li><span class="menu__name">Раф ванильный</span><span class="menu__dots"></span><span class="menu__price">6,50 BYN</span></li>
+            <li><span class="menu__name">Мокко</span><span class="menu__dots"></span><span class="menu__price">6,80 BYN</span></li>
+            <li><span class="menu__name">Какао</span><span class="menu__dots"></span><span class="menu__price">5,00 BYN</span></li>
+          </ul>
+        </div>
+
+        <!-- Альтернатива -->
+        <div class="menu__panel" data-menu-panel="alt">
+          <ul class="menu__list">
+            <li><span class="menu__name">V60 (Эфиопия)</span><span class="menu__dots"></span><span class="menu__price">7,50 BYN</span></li>
+            <li><span class="menu__name">V60 (Колумбия)</span><span class="menu__dots"></span><span class="menu__price">7,50 BYN</span></li>
+            <li><span class="menu__name">Аэропресс</span><span class="menu__dots"></span><span class="menu__price">7,00 BYN</span></li>
+            <li><span class="menu__name">Кемекс</span><span class="menu__dots"></span><span class="menu__price">7,50 BYN</span></li>
+            <li><span class="menu__name">Колд брю</span><span class="menu__dots"></span><span class="menu__price">7,00 BYN</span></li>
+            <li><span class="menu__name">Эспрессо-тоник</span><span class="menu__dots"></span><span class="menu__price">7,50 BYN</span></li>
+          </ul>
+        </div>
+
+        <!-- Десерты -->
+        <div class="menu__panel" data-menu-panel="desserts">
+          <ul class="menu__list">
+            <li><span class="menu__name">Круассан с миндалём</span><span class="menu__dots"></span><span class="menu__price">5,50 BYN</span></li>
+            <li><span class="menu__name">Круассан с шоколадом</span><span class="menu__dots"></span><span class="menu__price">5,50 BYN</span></li>
+            <li><span class="menu__name">Синнабон</span><span class="menu__dots"></span><span class="menu__price">6,50 BYN</span></li>
+            <li><span class="menu__name">Чизкейк</span><span class="menu__dots"></span><span class="menu__price">8,50 BYN</span></li>
+            <li><span class="menu__name">Брауни</span><span class="menu__dots"></span><span class="menu__price">7,00 BYN</span></li>
+            <li><span class="menu__name">Медовик</span><span class="menu__dots"></span><span class="menu__price">7,50 BYN</span></li>
+            <li><span class="menu__name">Тарт с лимоном</span><span class="menu__dots"></span><span class="menu__price">8,00 BYN</span></li>
+          </ul>
+        </div>
+
+        <!-- Завтраки -->
+        <div class="menu__panel" data-menu-panel="breakfast">
+          <ul class="menu__list">
+            <li><span class="menu__name">Сырники со сметаной</span><span class="menu__dots"></span><span class="menu__price">12,00 BYN</span></li>
+            <li><span class="menu__name">Омлет с томатами</span><span class="menu__dots"></span><span class="menu__price">13,00 BYN</span></li>
+            <li><span class="menu__name">Авокадо-тост с яйцом</span><span class="menu__dots"></span><span class="menu__price">14,00 BYN</span></li>
+            <li><span class="menu__name">Гранола с йогуртом</span><span class="menu__dots"></span><span class="menu__price">10,00 BYN</span></li>
+            <li><span class="menu__name">Каша овсяная с ягодами</span><span class="menu__dots"></span><span class="menu__price">9,50 BYN</span></li>
+            <li><span class="menu__name">Сэндвич с лососем</span><span class="menu__dots"></span><span class="menu__price">15,00 BYN</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="menu__download" data-reveal>
+        <a href="assets/menu.pdf" class="btn btn--ghost" download>
+          Скачать меню в PDF
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 4v12M6 12l6 6 6-6M4 20h16"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= О НАС ================= -->
+  <section class="section about" id="about">
+    <div class="container about__inner">
+      <div class="about__photo" data-reveal>
+        <img
+          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&q=80"
+          alt="Бариста за работой"
+          loading="lazy"
+          width="700"
+          height="850"
+        />
+      </div>
+
+      <div class="about__text" data-reveal>
+        <p class="eyebrow">О нас</p>
+        <h2 class="section__title">Маленькая кофейня<br>с большим уважением к кофе</h2>
+        <p>
+          Мы открылись в 2018-м на тихой улице в центре Минска. Тогда в зале
+          было четыре столика и одна кофемашина. Сегодня — то же место,
+          та же команда и то же отношение к делу.
+        </p>
+        <p>
+          Мы обжариваем зерно сами, печём круассаны к открытию и варим кофе
+          так, чтобы вам хотелось вернуться. Без спешки, без лишнего шума,
+          без «модных» решений ради моды.
+        </p>
+        <p class="about__sign">— Команда KOFЕ &amp; ТОЧКА</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ГАЛЕРЕЯ ================= -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">Галерея</p>
+        <h2 class="section__title">Как у нас внутри</h2>
+        <p class="section__lead">Интерьер, латте-арт и атмосфера — только реальные фото.</p>
+      </header>
+
+      <div class="gallery__grid" id="gallery-grid">
+        <button class="gallery-card" data-reveal aria-label="Открыть фото интерьера">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80" alt="Интерьер кофейни" loading="lazy" width="600" height="600" />
+        </button>
+        <button class="gallery-card" data-reveal aria-label="Открыть фото латте-арт">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&q=80" alt="Латте-арт" loading="lazy" width="600" height="600" />
+        </button>
+        <button class="gallery-card" data-reveal aria-label="Открыть фото зерна">
+          <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80" alt="Кофейное зерно" loading="lazy" width="600" height="600" />
+        </button>
+        <button class="gallery-card" data-reveal aria-label="Открыть фото кофе">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="Чашка кофе" loading="lazy" width="600" height="600" />
+        </button>
+        <button class="gallery-card" data-reveal aria-label="Открыть фото витрины">
+          <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=800&q=80" alt="Витрина с десертами" loading="lazy" width="600" height="600" />
+        </button>
+        <button class="gallery-card" data-reveal aria-label="Открыть фото столика">
+          <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=800&q=80" alt="Столик у окна" loading="lazy" width="600" height="600" />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= БРОНИРОВАНИЕ ================= -->
+  <section class="section booking" id="booking">
+    <div class="container">
+      <header class="section__head" data-reveal>
+        <p class="eyebrow">Бронирование</p>
+        <h2 class="section__title">Забронировать столик</h2>
+        <p class="section__lead">Оставьте заявку — подтвердим бронь по телефону в течение 15 минут.</p>
+      </header>
+
+      <div class="booking__grid">
+        <form class="booking-form" id="booking-form" novalidate data-reveal>
+          <div class="field">
+            <input type="text" id="name" name="name" placeholder=" " required />
+            <label for="name">Имя</label>
+          </div>
+          <div class="field">
+            <input type="tel" id="phone" name="phone" placeholder=" " required />
+            <label for="phone">Телефон</label>
+          </div>
+          <div class="booking-form__row">
+            <div class="field">
+              <input type="date" id="date" name="date" required />
+              <label for="date" class="field__static">Дата</label>
+            </div>
+            <div class="field">
+              <input type="time" id="time" name="time" required />
+              <label for="time" class="field__static">Время</label>
+            </div>
+            <div class="field">
+              <select id="guests" name="guests" required>
+                <option value="">Гости</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6+</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary">
+            Отправить заявку
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <p class="booking-form__note">
+            Нажимая кнопку, вы соглашаетесь с <a href="#" class="link">политикой конфиденциальности</a>.
+          </p>
+          <p class="booking-form__success" hidden>Спасибо! Мы перезвоним в течение 15 минут.</p>
+        </form>
+
+        <aside class="booking__aside" data-reveal>
+          <h3 class="booking__aside-title">Заказ навынос</h3>
+          <p>Не хотите ждать? Соберём заказ за 10 минут — заберёте по пути или привезём.</p>
+          <div class="booking__aside-actions">
+            <a href="https://wa.me/375290000000" target="_blank" rel="noopener" class="btn btn--primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M3 21l1.5-4A8.5 8.5 0 1 1 8 20.5L3 21z"/>
+              </svg>
+              Заказать в WhatsApp
+            </a>
+            <a href="tel:+375290000000" class="btn btn--ghost">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 6.2 2 2 0 0 1 5 4z"/>
+              </svg>
+              Позвонить
+            </a>
+          </div>
+          <hr class="booking__aside-divider" />
+          <p class="booking__aside-note">
+            Средний чек навынос — <strong>12–18 BYN</strong>. Самовывоз без доплат,
+            доставка по центру — <strong>5 BYN</strong>.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= КОНТАКТЫ ================= -->
+  <section class="section contacts" id="contacts">
+    <div class="container contacts__inner">
+      <div class="contacts__info" data-reveal>
+        <p class="eyebrow">Контакты</p>
+        <h2 class="section__title">Ждём вас</h2>
+
+        <ul class="contacts__list">
+          <li>
+            <span class="contacts__label">Адрес</span>
+            <p>Минск, ул. Октябрьская, 12<br>вход со двора</p>
+          </li>
+          <li>
+            <span class="contacts__label">Часы работы</span>
+            <p>Пн–Пт: 08:00 — 22:00<br>Сб–Вс: 09:00 — 23:00</p>
+          </li>
+          <li>
+            <span class="contacts__label">Телефон</span>
+            <p><a href="tel:+375290000000" class="link">+375 29 000-00-00</a></p>
+          </li>
+        </ul>
+
+        <div class="contacts__messengers">
+          <a href="https://wa.me/375290000000" class="messenger" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M3 21l1.5-4A8.5 8.5 0 1 1 8 20.5L3 21z"/>
+            </svg>
+            WhatsApp
+          </a>
+          <a href="https://t.me/" class="messenger" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M21 4L3 11l5 2 2 6 3-4 5 3 3-14z"/>
+            </svg>
+            Telegram
+          </a>
+          <a href="https://instagram.com/" class="messenger" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/>
+            </svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="contacts__map" data-reveal>
+        <!-- Вставьте сюда iframe Яндекс.Карт: код ниже — временная заглушка -->
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?text=Минск%20улица%20Октябрьская%2012&z=16"
+          width="100%"
+          height="100%"
+          frameborder="0"
+          title="Кофейня на карте"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= ПОДВАЛ ================= -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <p class="logo logo--footer"><span class="logo__mark">☕</span> KOFЕ &amp; ТОЧКА</p>
+      <p class="footer__tag">Уютная кофейня в центре Минска. Своя обжарка, свежая выпечка, спокойный темп.</p>
+    </div>
+
+    <div class="footer__cols">
+      <div>
+        <p class="footer__heading">Меню</p>
+        <a href="#menu">Кофе</a>
+        <a href="#menu">Альтернатива</a>
+        <a href="#menu">Десерты</a>
+        <a href="#menu">Завтраки</a>
+      </div>
+      <div>
+        <p class="footer__heading">О нас</p>
+        <a href="#about">История</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#booking">Бронирование</a>
+      </div>
+      <div>
+        <p class="footer__heading">Контакты</p>
+        <a href="tel:+375290000000">+375 29 000-00-00</a>
+        <a href="https://wa.me/375290000000" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <p>© <span id="year">2025</span> KOFЕ &amp; ТОЧКА · ИП Иванов И. И. · УНП 000000000</p>
+    <a href="#" class="link">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<!-- Плавающая кнопка «Заказать» -->
+<a href="#booking" class="sticky-cta" id="sticky-cta">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <path d="M6 2l1 4h10l1-4M4 6h16l-1.5 12a3 3 0 0 1-3 2.7h-7A3 3 0 0 1 5.5 18L4 6z"/>
+  </svg>
+  Заказать
+</a>
+
+<!-- Лайтбокс галереи -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" aria-label="Закрыть">×</button>
+  <img src="" alt="" class="lightbox__img" />
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>
