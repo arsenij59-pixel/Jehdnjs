@@ -1,0 +1,106 @@
+/* ---------- Keyframes ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Reveal-механизм ---------- */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s var(--ease),
+              transform 0.8s var(--ease);
+  will-change: opacity, transform;
+}
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Каскад для карточек хитов */
+.hits__grid [data-reveal]:nth-child(1) { transition-delay: 0.00s; }
+.hits__grid [data-reveal]:nth-child(2) { transition-delay: 0.08s; }
+.hits__grid [data-reveal]:nth-child(3) { transition-delay: 0.16s; }
+.hits__grid [data-reveal]:nth-child(4) { transition-delay: 0.24s; }
+
+/* Каскад для преимуществ */
+.benefits__grid [data-reveal]:nth-child(1) { transition-delay: 0.00s; }
+.benefits__grid [data-reveal]:nth-child(2) { transition-delay: 0.08s; }
+.benefits__grid [data-reveal]:nth-child(3) { transition-delay: 0.16s; }
+.benefits__grid [data-reveal]:nth-child(4) { transition-delay: 0.24s; }
+
+/* Каскад для галереи */
+.gallery__grid [data-reveal]:nth-child(1) { transition-delay: 0.00s; }
+.gallery__grid [data-reveal]:nth-child(2) { transition-delay: 0.06s; }
+.gallery__grid [data-reveal]:nth-child(3) { transition-delay: 0.12s; }
+.gallery__grid [data-reveal]:nth-child(4) { transition-delay: 0.18s; }
+.gallery__grid [data-reveal]:nth-child(5) { transition-delay: 0.24s; }
+.gallery__grid [data-reveal]:nth-child(6) { transition-delay: 0.30s; }
+
+/* ---------- HERO — построчное появление ---------- */
+.hero__eyebrow,
+.hero__line,
+.hero__lead,
+.hero__actions {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
+}
+.hero.is-revealed .hero__eyebrow {
+  opacity: 0.75;
+  transform: translateY(0);
+  transition-delay: 0.1s;
+}
+.hero.is-revealed .hero__line:nth-child(1) {
+  opacity: 1; transform: translateY(0);
+  transition-delay: 0.2s;
+}
+.hero.is-revealed .hero__line:nth-child(2) {
+  opacity: 1; transform: translateY(0);
+  transition-delay: 0.35s;
+}
+.hero.is-revealed .hero__lead {
+  opacity: 1; transform: translateY(0);
+  transition-delay: 0.55s;
+}
+.hero.is-revealed .hero__actions {
+  opacity: 1; transform: translateY(0);
+  transition-delay: 0.75s;
+}
+
+/* Мобильный — без slowZoom для производительности */
+@media (max-width: 768px) {
+  .hero__media img { animation: none; }
+}
+
+/* ================= prefers-reduced-motion ================= */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hero__media img { animation: none !important; }
+  .btn--pulse { animation: none !important; }
+
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
+
+  .hero__eyebrow,
+  .hero__line,
+  .hero__lead,
+  .hero__actions {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .underline path { stroke-dashoffset: 0 !important; }
+  .sticky-cta { opacity: 1; transform: none; pointer-events: auto; }
+}
