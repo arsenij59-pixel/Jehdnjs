@@ -1,0 +1,293 @@
+/* ---------- Кнопки ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 28px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  transition: transform 0.28s var(--ease),
+              box-shadow 0.28s var(--ease),
+              background-color 0.28s var(--ease),
+              color 0.28s var(--ease),
+              border-color 0.28s var(--ease);
+  will-change: transform;
+  white-space: nowrap;
+}
+.btn svg {
+  transition: transform 0.28s var(--ease);
+}
+.btn:hover svg { transform: translateX(5px); }
+
+.btn--sm { padding: 11px 20px; font-size: 0.86rem; }
+.btn--sm svg { width: 14px; height: 14px; }
+
+.btn--primary {
+  background: var(--brown);
+  color: var(--cream);
+  box-shadow: 0 4px 14px rgba(92, 64, 51, 0.22);
+}
+.btn--primary:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 24px rgba(92, 64, 51, 0.32);
+  background: var(--brown-soft);
+}
+.btn--primary:active {
+  transform: scale(0.97);
+  box-shadow: inset 0 2px 8px rgba(42, 33, 25, 0.22);
+}
+
+.btn--ghost {
+  border: 1px solid var(--line);
+  color: var(--dark);
+  background: transparent;
+}
+.btn--ghost:hover {
+  transform: scale(1.03);
+  border-color: var(--brown);
+  color: var(--brown);
+}
+.btn--ghost:active { transform: scale(0.97); }
+
+.btn--on-dark {
+  color: var(--cream);
+  border-color: rgba(245, 239, 230, 0.4);
+}
+.btn--on-dark:hover {
+  color: var(--dark);
+  background: var(--cream);
+  border-color: var(--cream);
+}
+
+/* Мягкая пульсация для главного CTA */
+.btn--pulse {
+  animation: pulseCTA 4s var(--ease) infinite;
+}
+@keyframes pulseCTA {
+  0%, 100% { box-shadow: 0 4px 14px rgba(92, 64, 51, 0.22); }
+  50% { box-shadow: 0 4px 14px rgba(92, 64, 51, 0.22), 0 0 0 12px rgba(92, 64, 51, 0.08); }
+}
+
+/* ---------- Ссылки в навигации ---------- */
+.nav__link {
+  position: relative;
+  padding: 6px 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--dark);
+  opacity: 0.78;
+  transition: opacity 0.25s var(--ease);
+}
+.nav__link::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 100%; height: 1px;
+  background: var(--brown);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.35s var(--ease);
+}
+.nav__link:hover { opacity: 1; }
+.nav__link:hover::after { transform: scaleX(1); }
+
+/* ---------- Chips ---------- */
+.chip {
+  padding: 10px 20px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--dark);
+  background: transparent;
+  transition: background-color 0.25s var(--ease),
+              border-color 0.25s var(--ease),
+              color 0.25s var(--ease),
+              transform 0.2s var(--ease);
+}
+.chip:hover {
+  border-color: var(--brown);
+  color: var(--brown);
+  transform: translateY(-1px);
+}
+.chip:active { transform: scale(0.97); }
+.chip.is-active {
+  background: var(--brown);
+  border-color: var(--brown);
+  color: var(--cream);
+}
+
+/* ---------- Поля формы ---------- */
+.field {
+  position: relative;
+  margin-bottom: 18px;
+}
+.field input,
+.field select {
+  width: 100%;
+  padding: 22px 16px 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--dark);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  outline: none;
+  transition: border-color 0.25s var(--ease),
+              box-shadow 0.25s var(--ease);
+  appearance: none;
+  height: 60px;
+}
+.field select {
+  cursor: pointer;
+  padding-top: 22px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--brown) 50%),
+                    linear-gradient(135deg, var(--brown) 50%, transparent 50%);
+  background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  padding-right: 36px;
+}
+.field label {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.95rem;
+  color: var(--brown-soft);
+  opacity: 0.65;
+  pointer-events: none;
+  transition: transform 0.25s var(--ease),
+              font-size 0.25s var(--ease),
+              color 0.25s var(--ease),
+              top 0.25s var(--ease),
+              opacity 0.25s var(--ease);
+}
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label {
+  top: 11px;
+  transform: translateY(0);
+  font-size: 0.7rem;
+  color: var(--brown);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 1;
+}
+.field__static {
+  top: 11px !important;
+  transform: translateY(0) !important;
+  font-size: 0.7rem !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brown) !important;
+  opacity: 1 !important;
+}
+.field input:focus,
+.field select:focus {
+  border-color: var(--brown);
+  box-shadow: 0 0 0 3px rgba(92, 64, 51, 0.10);
+}
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label { color: var(--brown); }
+
+/* ---------- Липкая кнопка «Заказать» ---------- */
+.sticky-cta {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 26px;
+  border-radius: 999px;
+  background: var(--green);
+  color: var(--cream);
+  font-weight: 500;
+  font-size: 0.95rem;
+  box-shadow: 0 12px 28px rgba(58, 77, 63, 0.32);
+  opacity: 0;
+  transform: translateY(24px);
+  pointer-events: none;
+  transition: opacity 0.4s var(--ease),
+              transform 0.4s var(--ease),
+              background-color 0.25s var(--ease),
+              box-shadow 0.25s var(--ease);
+}
+.sticky-cta.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.sticky-cta:hover {
+  background: var(--green-soft);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(58, 77, 63, 0.4);
+}
+.sticky-cta:active { transform: translateY(0) scale(0.97); }
+
+/* ---------- Лайтбокс ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(42, 33, 25, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s var(--ease);
+  padding: 24px;
+}
+.lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.lightbox__img {
+  max-width: 100%;
+  max-height: 90vh;
+  border-radius: var(--radius);
+  transform: scale(0.96);
+  transition: transform 0.35s var(--ease);
+  box-shadow: 0 40px 90px -40px #000;
+}
+.lightbox.is-open .lightbox__img { transform: scale(1); }
+.lightbox__close {
+  position: absolute;
+  top: 20px; right: 24px;
+  font-size: 2.4rem;
+  color: var(--cream);
+  line-height: 1;
+  transition: transform 0.3s var(--ease);
+}
+.lightbox__close:hover { transform: rotate(90deg); }
+
+/* ---------- Мессенджеры ---------- */
+.messenger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--dark);
+  transition: border-color 0.25s var(--ease),
+              color 0.25s var(--ease),
+              transform 0.25s var(--ease);
+}
+.messenger:hover {
+  border-color: var(--brown);
+  color: var(--brown);
+  transform: translateY(-2px);
+}
+.messenger svg {
+  transition: transform 0.25s var(--ease);
+}
+.messenger:hover svg { transform: translateX(2px); }
